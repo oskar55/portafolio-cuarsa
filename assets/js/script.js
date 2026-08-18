@@ -60,6 +60,18 @@ const proyectos = [
     categoria: "Servicios profesionales",
     url: "https://asprofessionalfurniturerepair.com/",
     color: "blue"
+  },
+  {
+    nombre: "Fertti",
+    categoria: "Agroindustria",
+    url: "https://fertti.com.co/",
+    color: "purple"
+  },
+  {
+    nombre: "APH Administraciones",
+    categoria: "Administración & propiedad horizontal",
+    url: "https://aphadministraciones.com/",
+    color: "lime"
   }
 ];
 
